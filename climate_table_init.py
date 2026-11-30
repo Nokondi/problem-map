@@ -1,5 +1,5 @@
 import requests
-from datetime import date, datetime, timedelta
+from datetime import datetime, timedelta
 import sqlalchemy as db
 import json
 
